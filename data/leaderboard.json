@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "appId": 5027510,
-  "updated": "2026-12-04T07:58:28.422Z",
+  "updated": "2026-12-04T20:54:29.418Z",
   "note": "",
   "boards": [
     {
@@ -147,36 +147,36 @@
         },
         {
           "rank": 20,
+          "name": "Zimf",
+          "profile": "https://steamcommunity.com/id/kibershlang/",
+          "score": 6,
+          "detail": ""
+        },
+        {
+          "rank": 21,
           "name": "vas g",
           "profile": "https://steamcommunity.com/id/vas1stdas/",
           "score": 6,
           "detail": ""
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Instixic",
           "profile": "https://steamcommunity.com/profiles/76561198002001538/",
           "score": 6,
           "detail": ""
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Scout",
           "profile": "https://steamcommunity.com/profiles/76561198815220267/",
           "score": 3,
           "detail": ""
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Mammon",
           "profile": "https://steamcommunity.com/profiles/76561198680667279/",
-          "score": 3,
-          "detail": ""
-        },
-        {
-          "rank": 24,
-          "name": "gecsus777",
-          "profile": "https://steamcommunity.com/profiles/76561198384299591/",
           "score": 3,
           "detail": ""
         }
