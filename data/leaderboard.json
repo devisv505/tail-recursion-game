@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "appId": 5027510,
-  "updated": "2026-12-15T13:59:24.984Z",
+  "updated": "2026-12-16T08:38:05.153Z",
   "note": "",
   "boards": [
     {
@@ -49,107 +49,107 @@
         },
         {
           "rank": 6,
+          "name": "Zimf",
+          "profile": "https://steamcommunity.com/id/kibershlang/",
+          "score": 43,
+          "detail": ""
+        },
+        {
+          "rank": 7,
           "name": "normal",
           "profile": "https://steamcommunity.com/profiles/76561199401185824/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "maciej",
           "profile": "https://steamcommunity.com/profiles/76561198821502966/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "fchabi",
           "profile": "https://steamcommunity.com/profiles/76561198685521206/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Zereth",
           "profile": "https://steamcommunity.com/id/elarkaso/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "omri",
           "profile": "https://steamcommunity.com/profiles/76561198164398813/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "sargeantSasquatch",
           "profile": "https://steamcommunity.com/profiles/76561198131931136/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Everwinter",
           "profile": "https://steamcommunity.com/id/kaze_katsuya/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Léteurface",
           "profile": "https://steamcommunity.com/profiles/76561198056931702/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "ChoiceHoney",
           "profile": "https://steamcommunity.com/id/gabe1118/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Dopler",
           "profile": "https://steamcommunity.com/id/dopler11/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Ballista",
           "profile": "https://steamcommunity.com/profiles/76561197972449582/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Taeterific",
           "profile": "https://steamcommunity.com/id/Taeterific/",
           "score": 43,
           "detail": ""
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Who Am I?",
           "profile": "https://steamcommunity.com/id/WaI75/",
           "score": 15,
           "detail": ""
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "rcz",
           "profile": "https://steamcommunity.com/profiles/76561198097800158/",
           "score": 7,
-          "detail": ""
-        },
-        {
-          "rank": 20,
-          "name": "Zimf",
-          "profile": "https://steamcommunity.com/id/kibershlang/",
-          "score": 6,
           "detail": ""
         },
         {
